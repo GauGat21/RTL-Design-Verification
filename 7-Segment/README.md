@@ -36,4 +36,4 @@ Simulated using Icarus Verilog on EDA Playground.
 - Reference-model-based verification
 - Exhaustive testing of a small input space
 
-https://edaplayground.com/x/ibeD
+https://edaplayground.com/x/cKSG
