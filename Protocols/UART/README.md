@@ -1,6 +1,6 @@
 # UART (Universal Asynchronous Receiver-Transmitter) — RTL Design & Verification
 
-A parameterized, synthesizable **UART Receiver (`uart_rx`)** and Transmitter (`uart_tx`) design written in **Verilog / SystemVerilog** as part of my RTL-to-GDSII signoff coursework (NIELIT ChipCraft) and VLSI design portfolio.
+A parameterized, synthesizable **UART Receiver (`uart_rx`)** and Transmitter (`uart_tx`) design written in **SystemVerilog**.
 
 ## Overview
 
